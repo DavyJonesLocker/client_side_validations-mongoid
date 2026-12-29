@@ -18,7 +18,7 @@ jobs:
 
     strategy:
       matrix:
-        ruby-version: ['3.2', '3.3', '3.4', '4.0']
+        ruby-version: ['3.2', '3.3', '3.4', '4.0', '4.1']
         gemfile: [ csv_24.0, mongoid_9.0 ]
         channel: ['stable']
 
