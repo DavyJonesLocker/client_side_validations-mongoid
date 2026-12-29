@@ -32,6 +32,12 @@ jobs:
           - ruby-version: '3.4'
             gemfile: csv_edge
             channel: 'experimental'
+          - ruby-version: '4.0'
+            gemfile: csv_edge
+            channel: 'experimental'
+          - ruby-version: '4.1'
+            gemfile: csv_edge
+            channel: 'experimental'
           - ruby-version: 'head'
             gemfile: csv_edge
             channel: 'experimental'
@@ -43,6 +49,12 @@ jobs:
             gemfile: mongoid_edge
             channel: 'experimental'
           - ruby-version: '3.4'
+            gemfile: mongoid_edge
+            channel: 'experimental'
+          - ruby-version: '4.0'
+            gemfile: mongoid_edge
+            channel: 'experimental'
+          - ruby-version: '4.1'
             gemfile: mongoid_edge
             channel: 'experimental'
           - ruby-version: 'head'
